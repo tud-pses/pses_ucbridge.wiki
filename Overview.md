@@ -1,0 +1,6 @@
+The ****pses_ucbridge**** package provides an interface to communicate with a STM32 microcontroller (or any other commercially availible microcontroller) through a serial connection (RS-232). The communication protocol is based on ascii encoded strings which can easily be displayed in a command line tool. Sensor data however can be transmitted as groups either in ascii, hex or base64 encoding. Commands to or from the microcontroller are made availible through ros service calls or simple ros standard messages. Periodically transmitted grouped sensor data, e.g. from IMUs or magnetic field sensors, is published as ros sensor messages.
+
+In the current state this package is configured to communicate using a unique protocol developed for "Real Time Systems Lab" at TU-Darmstadt. Within the context of the lab a stm32 is used to control the steering and driving motor of an autonomous robot and gather sensor information.
+The uc_bridge package is used to establish communication between the stm32 and a standard x86 based PC running linux and ros.
+
+However, the package was designed with modularity in mind. If you want to use our own communication protocol, you can define the syntax of your commands to suit your needs.
